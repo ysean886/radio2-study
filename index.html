@@ -718,7 +718,7 @@ function openGoogle() {
 
     let correctAnswerText = q.options[q.answer];
 
-    let queryText = `請幫我解答這題業餘無線電題目並包含一、題目在問什麼？二、核心觀念解析。三、考試必背金句。四、延伸知識。五、做出圖文學習卡。\n\n${currentIndex + 1}. ${q.question}\n(1) ${q.options[0]}\n(2) ${q.options[1]}\n(3) ${q.options[2]}\n(4) ${q.options[3]}\n\n正確答案為 "(${q.answer+1}) ${correctAnswerText}"`;
+    let queryText = `請幫我解答這題業餘無線電題目並包含一、題目在問什麼？二、核心觀念解析。三、考試必背金句。四、延伸知識。五、彙整成含圖文的學習卡。\n\n${currentIndex + 1}. ${q.question}\n(1) ${q.options[0]}\n(2) ${q.options[1]}\n(3) ${q.options[2]}\n(4) ${q.options[3]}\n\n正確答案為 "(${q.answer+1}) ${correctAnswerText}"`;
 
     let encodedQuery = encodeURIComponent(queryText);
     window.open(`https://www.google.com/search?udm=50&q=${encodedQuery}`, '_blank');
